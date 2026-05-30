@@ -73,3 +73,9 @@ Invoke-RestMethod http://127.0.0.1:8080/health
 ---
 
 ⚛️ Built with curiosity · Quantum Nexus 💜
+
+<div align="center">
+
+🔮 *Where classical bits meet quantum states* 🔮
+
+</div>
