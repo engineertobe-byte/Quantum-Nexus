@@ -1,52 +1,75 @@
-# Quantum Nexus
+# ⚛️ Quantum Nexus 💜
 
-A full-stack quantum computing educational platform.
+> 🔮 A full-stack quantum computing educational platform — explore qubits, gates, and entanglement in the void.
 
-## Structure
+---
 
-- `backend/` — FastAPI + Groq AI tutor proxy (port **8080**)
-- `frontend/` — React + Vite + 3D Bloch sphere simulator (port **5173**)
+## 🟣 Stack
 
-## Quick start (Windows)
+| Layer | Tech | Port |
+|-------|------|------|
+| ⚡ Backend | FastAPI + Groq AI tutor | **8080** |
+| ✨ Frontend | React + Vite + 3D Bloch sphere | **5173** |
 
-Double-click or run from terminal:
+---
 
-```powershell
-# Terminal 1 — Backend
-cd "c:\Users\hp\Downloads\quantum nexus\backend"
-.\start.bat
+## 🚀 Quick Start (Windows)
 
-# Terminal 2 — Frontend
-cd "c:\Users\hp\Downloads\quantum nexus\frontend"
-.\start.bat
-```
+### 1️⃣ Clone & setup
 
-Or manually (no venv activation needed):
+git clone https://github.com/engineertobe-byte/Quantum-Nexus.git
+cd Quantum-Nexus
 
-```powershell
-# Backend
-cd backend
+Copy the env template and add your Groq key:
+
+copy .env.example .env
+# Edit .env → set GROQ_API_KEY=gsk_your_key_here
+
+### 2️⃣ Backend ⚡
+
 python -m venv venv
 venv\Scripts\python.exe -m pip install -r requirements.txt
 venv\Scripts\uvicorn.exe main:app --reload --host 127.0.0.1 --port 8080
 
-# Frontend
-cd frontend
+### 3️⃣ Frontend ✨
+
+Open a second terminal:
+
 npm install
 npm install three @react-three/fiber@8.17.10 @react-three/drei@9.117.3 --legacy-peer-deps
 npm run dev
-```
+
+### 4️⃣ Launch 🌌
 
 Open http://localhost:5173
 
-## Test
+Click the 💜 purple tutor orb → ask "What is superposition?"
 
-```powershell
+---
+
+## 🧪 Test
+
 Invoke-RestMethod http://127.0.0.1:8080/health
-```
+# → { "status": "quantum foam stable" }
 
-## Notes
+---
 
-- Use the **`quantum nexus`** folder — not the old `Downloads\backend` path.
-- Port 8000 may be blocked on Windows; backend uses **8080**.
-- Groq model: `llama-3.3-70b-versatile` (the old `llama3-70b-8192` was decommissioned).
+## ⚛️ Features
+
+- 🔵 Bloch sphere — 3D qubit visualization
+- 🎛️ Gate palette — H, X, Y, Z, S, T, CNOT, Measure
+- 📚 4 lessons — Qubit → Superposition → Phase → Entanglement
+- 🤖 AI tutor — Groq-powered, explains as you experiment
+- 💾 Progress — saved in localStorage
+
+---
+
+## 🟣 Notes
+
+- 🔐 Never commit .env — only .env.example
+- 🚫 Port 8000 may be blocked on Windows → backend uses 8080
+- 🧠 Groq model: llama-3.3-70b-versatile
+
+---
+
+⚛️ Built with curiosity · Quantum Nexus 💜
