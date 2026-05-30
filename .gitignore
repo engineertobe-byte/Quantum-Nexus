@@ -1,0 +1,4 @@
+# .gitignore tells git which files not to track
+.env
+node_modules/
+dist/
